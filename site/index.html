@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="アイデアを小さく形にして、誰かに見せるためのPublic MVPスターターです。"
+    >
+    <meta name="theme-color" content="#40342b">
+    <title>あなたのアイデアを、まず見せよう。 | Public MVP Starter</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">本文へ移動</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="ページの先頭へ">
+          <span class="brand-mark" aria-hidden="true">F</span>
+          <span class="brand-copy">
+            <strong>FROGS</strong>
+            <small>VIBE CODING</small>
+          </span>
+        </a>
+
+        <nav aria-label="ページ内メニュー">
+          <a href="#idea">アイデア</a>
+          <a href="#demo">デモ</a>
+          <a href="#next">次の一歩</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> PUBLIC MVP STARTER</p>
+
+            <!-- ▼ 午前の練習で、この大きなタイトルを変更します -->
+            <h1>
+              <span class="hero-title-line">あなたの<span class="accent-text">アイデア</span>を、</span>
+              <br>まず見せよう。
+            </h1>
+
+            <p class="hero-lead">
+              完璧になるまで待たなくていい。いちばん大事な価値をひとつだけ形にして、
+              誰かの反応から次の一歩を見つけよう。
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#demo">動くデモを試す</a>
+              <a class="text-link" href="#idea">このページの中身を見る <span aria-hidden="true">→</span></a>
+            </div>
+
+            <ol class="progress-list" aria-label="今日の進め方">
+              <li class="is-current"><span>01</span> 手元で開く</li>
+              <li><span>02</span> 小さく変える</li>
+              <li><span>03</span> 公開して見せる</li>
+            </ol>
+          </div>
+
+          <div class="hero-visual" aria-label="Public MVPのイメージ">
+            <div class="orbit orbit-one" aria-hidden="true"></div>
+            <div class="orbit orbit-two" aria-hidden="true"></div>
+
+            <article class="preview-card">
+              <div class="browser-bar" aria-hidden="true">
+                <span></span><span></span><span></span>
+                <div>your-idea.pages.dev</div>
+              </div>
+              <div class="preview-content">
+                <span class="preview-label">YOUR FIRST RELEASE</span>
+                <p class="preview-title">小さな一歩が、<br>誰かとの会話をつくる。</p>
+                <div class="preview-metric">
+                  <strong>1</strong>
+                  <span>まず届けたい<br>大事な価値</span>
+                </div>
+              </div>
+            </article>
+
+            <div class="floating-note note-one" aria-hidden="true">LOCAL ✓</div>
+            <div class="floating-note note-two" aria-hidden="true">PUBLIC ✓</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section idea-section" id="idea">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-number">01 / IDEA</p>
+            <h2>3つ決めれば、<br>つくり始められる。</h2>
+            <p>文章は仮のままで大丈夫です。自分のアイデアに合わせて、カードの中身を置き換えてみましょう。</p>
+          </div>
+
+          <div class="card-grid">
+            <article class="idea-card">
+              <span class="card-number">01</span>
+              <h3>だれのため？</h3>
+              <p>困っている人を、まずひとり思い浮かべます。</p>
+              <span class="card-prompt">例：新しい挑戦を始めたい学生</span>
+            </article>
+
+            <article class="idea-card featured">
+              <span class="card-number">02</span>
+              <h3>何を変える？</h3>
+              <p>その人に起きてほしい、小さな変化を決めます。</p>
+              <span class="card-prompt">例：最初の一歩が今日決まる</span>
+            </article>
+
+            <article class="idea-card">
+              <span class="card-number">03</span>
+              <h3>何を試す？</h3>
+              <p>反応を確かめる機能を、ひとつだけ選びます。</p>
+              <span class="card-prompt">例：3つの選択肢から選ぶ</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section demo-section" id="demo">
+        <div class="container demo-grid">
+          <div class="demo-copy">
+            <p class="section-number light">02 / TRY IT</p>
+            <h2>ひとつ動けば、<br>もうMVPになる。</h2>
+            <p>
+              右のボタンを押してみてください。このページのJavaScriptが、選んだ内容に合わせて表示を変えます。
+            </p>
+            <p class="privacy-note">
+              このデモは入力を保存・送信しません。ページを再読み込みすると元に戻ります。
+            </p>
+          </div>
+
+          <div class="demo-panel">
+            <p class="demo-kicker">QUICK REACTION</p>
+            <h3>このアイデア、どう思う？</h3>
+
+            <div class="reaction-buttons" role="group" aria-label="アイデアへの反応">
+              <button type="button" data-reaction="気になる" aria-pressed="false">気になる</button>
+              <button type="button" data-reaction="使ってみたい" aria-pressed="false">使ってみたい</button>
+              <button type="button" data-reaction="応援したい" aria-pressed="false">応援したい</button>
+            </div>
+
+            <div class="reaction-result" aria-live="polite" aria-atomic="true">
+              <span class="result-dot" aria-hidden="true"></span>
+              <p id="reaction-message">まだボタンは押されていません。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section next-section" id="next">
+        <div class="container next-grid">
+          <div>
+            <p class="section-number">03 / NEXT</p>
+            <h2>午後は、このページを<br>あなたのPublic MVPへ。</h2>
+          </div>
+
+          <ol class="next-steps">
+            <li>
+              <span>1</span>
+              <div><strong>決める</strong><p>誰の、どんな困りごとを変えるか。</p></div>
+            </li>
+            <li>
+              <span>2</span>
+              <div><strong>つくる</strong><p>いちばん大事な価値をひとつ形にする。</p></div>
+            </li>
+            <li>
+              <span>3</span>
+              <div><strong>見せる</strong><p>公開URLを渡して、反応を受け取る。</p></div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="container closing-card">
+          <p>READY FOR YOUR FIRST RELEASE?</p>
+          <h2>小さくつくって、早く見せよう。</h2>
+          <a class="button button-light" href="#top">最初に戻る</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <p>FROGS VIBE CODING / PUBLIC MVP STARTER</p>
+        <p>Built small. Shared early. <span id="current-year">2026</span></p>
+      </div>
+    </footer>
+  </body>
+</html>
